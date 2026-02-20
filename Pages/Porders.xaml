@@ -1,0 +1,38 @@
+﻿<Page x:Class="_23._106_dem_25.Pages.Porders"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:_23._106_dem_25.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Porders">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="100"/>
+        </Grid.ColumnDefinitions>
+
+        <DataGrid x:Name="DGprod" AutoGenerateColumns="False" Margin="10">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Артикль" Binding="{Binding article}"/>
+                <DataGridTextColumn Header="Дата заказа" Binding="{Binding orderDate}"/>
+                <DataGridTextColumn Header="Дата доставки" Binding="{Binding deliveryDate}"/>
+                <DataGridTextColumn Header="Получатель" Binding="{Binding userID}"/>
+                <DataGridTextColumn Header="ПВЗ" Binding="{Binding pvzID}"/>
+                <DataGridTextColumn Header="Код получения" Binding="{Binding code}"/>
+                <DataGridTextColumn Header="Статус" Binding="{Binding statusID}"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <Grid Grid.Column="1">
+            <Image Margin="10,10,10,360" Source="/Resources/Icon.JPG" Stretch="Fill"/>
+            <StackPanel VerticalAlignment="Bottom" Margin="10">
+                <Button Content="Заказы" Height="20" IsEnabled="False"/>
+                <Button Content="ПВЗ" Height="20" x:Name="Bpvz" Margin="0,10,0,10" Click="Bpvz_Click"/>
+                <Button Content="Товары" Height="20" x:Name="Bprods" Click="Bprods_Click"/>
+            </StackPanel>
+        </Grid>
+    </Grid>
+</Page>

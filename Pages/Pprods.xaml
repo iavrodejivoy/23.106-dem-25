@@ -1,0 +1,37 @@
+﻿<Page x:Class="_23._106_dem_25.Pages.Pprods"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:_23._106_dem_25.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Pprods">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="100"/>
+        </Grid.ColumnDefinitions>
+        
+        <DataGrid x:Name="DGprod" AutoGenerateColumns="False" Margin="10">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Описание" Binding="{Binding descr}"/>
+                <DataGridTextColumn Header="Производитель" Binding="{Binding developer}"/>
+                <DataGridTextColumn Header="Поставщик" Binding="{Binding developer}"/>
+                <DataGridTextColumn Header="Количество" Binding="{Binding amount}"/>
+                <DataGridTextColumn Header="Скидка, %" Binding="{Binding discount}"/>
+                <DataGridTextColumn Header="Цена" Binding="{Binding price}"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <Grid Grid.Column="1">
+            <Image Margin="10,10,10,360" Source="/Resources/Icon.JPG" Stretch="Fill"/>
+            <StackPanel VerticalAlignment="Bottom" Margin="10">
+                <Button Content="Заказы" Height="20" x:Name="Borders" Click="Borders_Click" />
+                <Button Content="ПВЗ" Height="20" x:Name="Bpvz" Margin="0,10,0,10" Click="Bpvz_Click"/>
+                <Button Content="Товары" Height="20" IsEnabled="False"/>
+            </StackPanel>
+        </Grid>
+    </Grid>
+</Page>

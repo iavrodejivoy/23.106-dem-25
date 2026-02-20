@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="ba0afe8b85c84739b941223484cf22a0" Name="Diagram1">
+        <EntityTypeShape EntityType="demekzModel.Categories" Width="1.5" PointX="0.75" PointY="2" IsExpanded="true" />
+        <EntityTypeShape EntityType="demekzModel.Orders" Width="1.5" PointX="5.25" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="demekzModel.Products" Width="1.5" PointX="3" PointY="1.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="demekzModel.PVZ" Width="1.5" PointX="3" PointY="5.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="demekzModel.Roles" Width="1.5" PointX="0.75" PointY="10.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="demekzModel.Statuses" Width="1.5" PointX="3" PointY="7.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="demekzModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="demekzModel.Users" Width="1.5" PointX="3" PointY="10.125" IsExpanded="true" />
+        <AssociationConnector Association="demekzModel.FK_Products_Categories" ManuallyRouted="false" />
+        <AssociationConnector Association="demekzModel.FK_Orders_Products" ManuallyRouted="false" />
+        <AssociationConnector Association="demekzModel.FK_Orders_PVZ" ManuallyRouted="false" />
+        <AssociationConnector Association="demekzModel.FK_Orders_Statuses" ManuallyRouted="false" />
+        <AssociationConnector Association="demekzModel.FK_Orders_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="demekzModel.FK_Users_Roles" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
